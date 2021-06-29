@@ -1,0 +1,3 @@
+Welcome to the nodb-forum wiki!
+
+We use MediaWiki. If you don't know how to format articles with MediaWiki, go to https://www.mediawiki.org/wiki/Help:Formatting.
