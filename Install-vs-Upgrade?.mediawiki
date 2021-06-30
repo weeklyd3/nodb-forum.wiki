@@ -1,0 +1,6 @@
+= Draft =
+This page isn't complete.
+== Install ==
+When you have a clean system and you are setting it up for the first time.
+== Upgrade ==
+Converting to a newer version.
