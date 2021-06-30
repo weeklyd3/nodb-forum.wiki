@@ -1,0 +1,15 @@
+If you just need to edit a page, clicking &lt;Edit> at the top will help you. Clicking Create Page will also create a page.
+
+<span style="background-color:red;"><strong>Note:</strong> Only create a page if you think the wiki needs it! If one of the pages may be on topic for your new topic, edit it in. Don't create duplicate pages.</span>
+
+<span style="background-color:red;"><strong>Note:</strong> MediaWiki is preferred over Markdown for the edit mode.</span>
+
+But if you need to change multiple pages, you should clone
+<code>https://github.com/weeklyd3/nodb-forum.wiki.git</code>
+using Git. Then, commit and push like you normally would.
+
+== Moderation ==
+The edit history for a page can be viewed: Edit > Page History. If you believe a spam edit was made:
+* Notice it as soon as it is found.
+* Add it to the Spam Log page.
+* Note the revision before spam, and restore it.
