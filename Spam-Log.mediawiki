@@ -1,0 +1,5 @@
+Write spam logs here. Like this:
+--------------
+User &lt;username> spammed.
+--------------
+<!-- leave horizontal rules between items -->
