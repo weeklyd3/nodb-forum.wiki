@@ -1,4 +1,0 @@
-<hr />
-That&rsquo;s the end!
-
-Content and source code licensed under GNU GPL 3.0.
