@@ -2,5 +2,7 @@
 This page isn't complete.
 == Install ==
 When you have a clean system and you are setting it up for the first time.
+
+<strong>Note</strong>: You should use the packages in the Releases. The forum board is created <strong>empty</strong>. You have to create accounts yourself.
 == Upgrade ==
 Converting to a newer version.
