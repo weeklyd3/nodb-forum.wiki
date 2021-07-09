@@ -1,0 +1,4 @@
+You don't have to do anything to tell us about it. "This is good" without any other information clutters up the Issues and Discussions. It is also a nuisance to find if people are searching. So if you have nothing to say, please help us by not saying anything in Issues or Discussions.
+
+==Have something to say about why this is good?==
+Go [https://github.com/weeklyd3/nodb-forum/discussions/3 here] and answer the question. Thanks!
