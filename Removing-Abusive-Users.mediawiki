@@ -1,0 +1,19 @@
+Sometimes, things just '''don't work out.''' Maybe someone bullied you: 
+<!-- i dunno mediawiki, so let's use HTML -->
+<blockquote>
+'''User1''': Delete your account! <br />  
+'''Me''': No  <br />
+'''Administrator''': Done.  <br />
+'''Me''': N&mdash;  <br />
+'''System''': Your account has been deleted.
+</blockquote>
+Well, here are some things you can do:
+* '''if you're an admin''', open:
+# menu -> moderation tools
+# top bar -> topics: <br /> <img src="https://user-images.githubusercontent.com/79176077/126715152-017f5863-9ad9-424a-a5d6-b98e593f0c4f.png" />
+# If a topic was abusive, check it and click <code>Remove</code>.
+# If a user was abusive, go to users, check the abusive user name, and remove it.
+# To remove files:
+## Click 'files' at the top. <br /><img src="https://user-images.githubusercontent.com/79176077/126715281-d31dcaba-0233-47bd-ad93-b5df5701754b.png" />
+## Check the abusive files.
+## Click 'delete'.
