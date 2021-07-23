@@ -1,0 +1,38 @@
+==WARNING: This is not actual web hosting, and should only be used for testing. It's a development server, not for production.==
+You can download PHP at https://php.net.
+===Setting up the Server===
+1. Check which ports are available. If port 8000 is taken, you cannot use it. Choose a port number that is not in use.
+
+2. Open a command prompt window.
+
+3. Clone the repo.
+
+4. cd to your file copy directory.
+
+5. Run <code>php -S 0.0.0.0:PORTNUM -t .</code> where PORTNUM is your port number.
+
+6. You'll see something like this: 
+<pre>
+PS C:\.git\nodb-forum> php -S 0.0.0.0:8000 -t .
+[Thu Jul 22 19:10:51 2021] PHP 8.0.6 Development Server (http://0.0.0.0:8000) started
+</pre>
+7. Open localhost:PORTNUM in your browser, where PORTNUM is your port number.
+8. In the console, you'll see something like this: 
+<pre>
+PS C:\.git\nodb-forum> php -S 0.0.0.0:8000 -t .
+[Thu Jul 22 19:10:51 2021] PHP 8.0.6 Development Server (http://0.0.0.0:8000) started
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:49712 [200]: GET /
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:49712 Closing
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:60352 Accepted
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:60352 [200]: GET /img/menu.png
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:60352 Closing
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:61202 Accepted
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:50577 Accepted
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:61202 [200]: GET /styles/main/main.css
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:50577 [200]: GET /img/logo.png
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:61202 Closing
+[Thu Jul 22 22:48:30 2021] 127.0.0.1:50577 Closing
+[Thu Jul 22 22:48:31 2021] 127.0.0.1:64915 Accepted
+</pre>
+
+9. And you've successfully set up your server!
