@@ -5,4 +5,4 @@ Was this helpful?
 <kbd><a href="https://github.com/weeklyd3/nodb-forum/wiki/Was-a-page-helpful%3F">Yes</a></kbd>
 <kbd><a href="https://github.com/weeklyd3/nodb-forum/discussions/2">No</a></kbd>
 
-Content and source code licensed under GNU GPL 3.0.
+Content and source code licensed under GNU AGPL 3.0.
