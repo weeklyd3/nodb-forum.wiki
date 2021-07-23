@@ -1,0 +1,37 @@
+== Installing ==
+It's not so hard, isn't it?
+=== Downloading ===
+Download a stable Release onto your computer.
+=== Getting Web Hosting Details ===
+You need to have your credidentials to be able to upload the forum software's files. You should ask your hosting provider about this. Many hosting sites have an 'information' section that looks something like this:
+{|
+|  '''Item''' || '''Value'''
+|-
+|  Username || <code>nodb-forum-webhost</code>
+|-
+|   Password || <code>ftp_password</code>
+|}
+You need to FTP the files to the Web server.
+=== Wait. ===
+Seriously. You've got to be patient.
+=== Visit the site. ===
+You'll see something like this:
+
+<img src="https://user-images.githubusercontent.com/79176077/126810588-91d00121-73fd-4250-9604-57ed1ce4e612.png" />
+
+Fill in the title:
+
+<img src="https://user-images.githubusercontent.com/79176077/126810650-10f06d20-92d6-4699-b4c9-8b5c24d8bbff.png" />
+
+Then click <code>install</code>.
+
+=== Final Steps ===
+'''Start building your community!''' Without many users, you're running a ghost town.
+
+'''Create an account called <code>admin</code>.''' This account will have special privileges, so use that username first so others can't use it!
+
+'''Once you're logged in as admin''', go to Menu -> Moderation Tools. Select '''Edit TOS'''. Edit the TOS, and then click '''Save'''.
+
+'''Check the topics from time to time''' to make sure nothing abusive comes.
+
+=== Enjoy! ===
