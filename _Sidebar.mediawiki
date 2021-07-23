@@ -1,3 +1,6 @@
 <strike>Advertise here</strike>
 
 just kidding, no ads allowed.
+
+----
+'''For Administrators''': [[PHP Trial Web Server]] | [[Install vs Upgrade?]] | [[Removing Abusive Users]]
