@@ -1,0 +1,40 @@
+Sometimes some users are abusive, or you just want to cool them down. Have no fear, ''user bans'' are here!
+
+== Why? ==
+There are four standard reasons:
+*TOS violation
+*Excess spamming
+*Unreasonable amount of abuse
+*To cool down
+== How? ==
+Go to Menu -> Moderation Tools.
+
+Select User Bans from the top.<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908737-d50b3e02-525f-4574-9294-63535a7329a0.png" />
+
+Check the users to ban:<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908747-b9c4aa47-4283-44d5-ae89-eab4d79bcccb.png" />
+
+Type a ban reason:<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908763-d8bd534f-9407-4aa1-bc97-7f431c33b71e.png" />
+
+Click the Ban button. The user will be banned.
+
+The user will see this screen:<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908788-188c999e-9f6a-4826-8662-72b258641c12.png" />
+
+== Unbanning users ==
+If you
+*accidentally banned someone
+*had a ban that should have lifted,
+you can unban users.
+=== How ===
+Click <em>Unban Users &raquo;</em>.
+
+Check the users to unban.<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908821-2297c18d-abf1-40aa-a5b1-06b93711cc30.png" />
+
+Click Unban.<br />
+<img src="https://user-images.githubusercontent.com/79176077/126908830-b0ebec7c-3ca4-40c3-968c-68a68c6d68d3.png" />
+
+The next time the user refreshes the page, they will be redirected back to Home.
