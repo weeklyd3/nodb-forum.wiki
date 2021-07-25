@@ -6,6 +6,7 @@ You can find the download links above.
 *Press Download Code, or a different download method if the repo says so.
 *Upload the folder inside to the extensions/ directory.
 *The tree now looks like this:
+<!-- I'm sorry, I drew this by hand. -->
 <pre>
 nodb-forum
  |
