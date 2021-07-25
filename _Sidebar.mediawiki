@@ -3,4 +3,4 @@
 just kidding, no ads allowed.
 
 ----
-'''For Administrators''': [[PHP Trial Web Server]] | [[Installing]] | [[Plugins]] | [[Removing Abusive Users]]
+'''For Administrators''': [[PHP Trial Web Server]] | [[Installing]] | [[Plugins]] | [[Removing Abusive Users]] | [[User Bans]]
