@@ -14,6 +14,8 @@ You need to have your credidentials to be able to upload the forum software's fi
 You need to FTP the files to the Web server.
 === Wait. ===
 Seriously. You've got to be patient.
+===No web hosting?===
+No problem, follow [[PHP Trial Web Server|these instructions]].
 === Visit the site. ===
 You'll see something like this:
 
