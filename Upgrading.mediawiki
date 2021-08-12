@@ -1,0 +1,5 @@
+=Upgrading=
+==If <code>UPGRADING.txt</code> exists...==
+Read the <code>UPGRADING.txt</code> file that was distributed with the source code. If there's no UPGRADING file, just download the release and replace the files.
+==Otherwise...==
+Just upload the files. Replace any existing files.
