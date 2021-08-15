@@ -1,0 +1,85 @@
+==Before we go any further==
+If you are too abusive on your target, you might get banned by the admins. Test on a [[Installing|sample installation]] first!
+==Chatbots==
+You should send this request:
+<pre>
+Location: POST /post_message_to_chat.php
+POST Form Data:
+  message: Markdown message.
+  room: Chat room name.
+  attach: Attachment filename.
+Cookies:
+  login: Username and password separated by NULL character
+</pre>
+An example program that posts a message:
+<pre lang="javascript">
+// Execute on computer where user is logged in
+let xhr = new XMLHttpRequest();
+let form = new FormData();
+form.set('message', 'my **message** _is_ ___here___');
+form.set('room', 'Welcome');
+form.set('attach', 'sample.txt');
+
+xhr.open('POST', '/post_message_to_chat.php');
+xhr.send(form);
+</pre>
+Yes, you can use Markdown!
+<pre>
+let xhr = new XMLHttpRequest();
+let form = new FormData();
+form.set('message', '\[Bot | Another Bot] This is a message with a `code block` and a [link to a user page](account/viewuser.php?user=admin).');
+form.set('room', 'Welcome');
+form.set('attach', 'sample.txt');
+
+xhr.open('POST', '/post_message_to_chat.php');
+xhr.send(form);
+</pre>
+This will ''probably'' get you banned:
+<pre>
+let xhr = new XMLHttpRequest();
+let form = new FormData();
+form.set('message', '\[Bot | Another Bot] This is a message with a `code block` and a [link to a user page](account/viewuser.php?user=admin).');
+form.set('room', 'Welcome');
+form.set('attach', 'sample.txt');
+
+while (true) {
+    xhr.open('POST', '/post_message_to_chat.php');
+    xhr.send(form);
+}
+</pre>
+==Automatic Topic Creations==
+Send a request:
+<pre>
+Location: POST /create.php
+POST Form Data: 
+  roomtitle: Room title, fails if already exists.
+  description: Room description, uses Markdown
+  tags: List of tags, separated by spaces.
+Cookies:
+  login: [username]\0[password] without the brackets.
+</pre>
+Demo:
+<pre>
+let xhr = new XMLHttpRequest();
+let form = new FormData();
+form.set('description', 'Room description');
+form.set('tags', 'python php javascript');
+form.set('roomtitle', 'Chatbot created');
+
+xhr.open('POST', '/create.php');
+xhr.send(form);
+</pre>
+Again, '''''this will probably get you banned''''':
+<pre>
+let xhr = new XMLHttpRequest();
+let form = new FormData();
+form.set('description', 'Room description');
+form.set('tags', 'python php javascript');
+form.set('roomtitle', 'Chatbot created');
+
+for (var i = 1; i > 0; i++) {
+  xhr.open('POST', '/create.php', true);
+  xhr.send();
+}
+</pre>
+==Have fun!==
