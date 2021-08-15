@@ -82,4 +82,14 @@ for (var i = 1; i > 0; i++) {
   xhr.send();
 }
 </pre>
+==Parsing Markdown==
+Take your pick at the POST form data!
+<pre>
+Location: POST /libraries/parsemd.php
+POST form data:
+  description: Markdown to parse
+             - OR -
+  message: Markdown to parse
+</pre>
+It will return the parsed Markdown (using [https://github.com/erusev/parsedown Parsedown]), without any DOCTYPE's or anything else.
 ==Have fun!==
