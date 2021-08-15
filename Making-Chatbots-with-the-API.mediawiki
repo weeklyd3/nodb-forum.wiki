@@ -79,7 +79,8 @@ form.set('roomtitle', 'Chatbot created');
 
 for (var i = 1; i > 0; i++) {
   xhr.open('POST', '/create.php', true);
-  xhr.send();
+  form.set("roomtitle", "chat"+i);
+  xhr.send(form);
 }
 </pre>
 ==Parsing Markdown==
