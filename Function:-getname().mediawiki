@@ -1,0 +1,6 @@
+<pre>getname(): string|null</pre>
+Returns the logged in user's name, or null if the user is not logged in.
+
+Example:
+
+<pre><strong>You are logged in as <?php echo htmlspecialchars(getname()); ?></strong></pre>
