@@ -1,0 +1,2 @@
+<pre>custom_substr_count(string $haystack, array $needles): int</pre>
+Counts occurrences of $needles in $haystack. Case insensitive.
