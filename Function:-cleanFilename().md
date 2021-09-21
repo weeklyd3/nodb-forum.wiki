@@ -6,6 +6,7 @@ The replaced characters are:
 ?, /, \, *, |, <, >, " -> "-"</pre>
 
 Example:
-<pre>if (file_exists(__DIR__ . '/data/accounts/' . cleanFilename(getname()) . '/user.txt')) echo "User " . htmlspecialchars(getname()) . ' exists'));</pre>
+<pre>if (file_exists(__DIR__ . '/data/accounts/' . cleanFilename(getname()) . '/user.txt')) 
+echo "User " . htmlspecialchars(getname()) . ' exists'));</pre>
 
 See also [[getname()|Function: getname()]].
