@@ -1,0 +1,15 @@
+<pre>friendlyDate(int $timestamp): string</pre>
+Formats a date.
+
+Examples:
+{|
+|1/1/1970 12:00:00 AM
+|1/1 '70 @ 00:00
+|-
+|<code>strtotime(date("y-m-d 12:34"))</code>
+|12:34
+|-
+|<code>strtotime(date("1/1/y 12:34"))</code>
+|1/1 @ 12:34
+|}
+Why don't you just go play with it yourself? Just make sure to <code>require 'libraries/lib.php'</code>.
