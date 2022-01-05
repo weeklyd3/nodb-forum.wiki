@@ -1,0 +1,32 @@
+ diff(string $old, string $new): null
+
+Constructs a diff of the two strings.
+
+'''Note''': Before shipping changes, please visit libraries/testcases/diff.php to see if the diffs render correctly.
+
+Sample input:
+
+ diff("This is an unchanged line\nThis is a changed line", "This is an unchanged line\nChanged!\nAdded line");
+
+Sample output:
+<pre>
+	<table class="table">
+		<tr><th>Original</th><th>Comment</th><th>New</th></tr>
+				<tr>
+				 <td style="white-space:break-spaces;"><del>This is an unchanged line</del></td>
+				 <td class="diff-comment">kept -></td>
+				 <td style="white-space:break-spaces;"><ins>This is an unchanged line</ins></td>
+			 </tr>		<tr>
+				 <td class="delete-string" style="white-space:break-spaces;"><del>This is a changed line</del></td>
+				 <td class="diff-comment">kept -></td>
+				 <td style="white-space:break-spaces;"  class="add-string"><ins>Changed!</ins></td>
+			 </tr>		<tr>
+				 <td class="delete-string" style="white-space:break-spaces;"><del></del></td>
+				 <td class="diff-comment">added -></td>
+				 <td style="white-space:break-spaces;"  class="add-string"><ins>Added line</ins></td>
+			 </tr>	</table>
+</pre>
+
+Screenshot of output:<br />
+<img src="https://user-images.githubusercontent.com/79176077/148154018-f132e393-3754-444d-a073-67b9a3381f93.png" />
+
