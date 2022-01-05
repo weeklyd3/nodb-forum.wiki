@@ -1,3 +1,5 @@
+Defined in libraries/diff.php
+
  diff(string $old, string $new): null
 
 Constructs a diff of the two strings.
