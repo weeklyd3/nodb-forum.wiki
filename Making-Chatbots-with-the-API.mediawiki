@@ -1,6 +1,6 @@
 ==Before we go any further==
 If you are too abusive on your target, you might get banned by the admins. Test on a [[Installing|sample installation]] first!
-==Chatbots==
+==Sending messages==
 You should send this request:
 <pre>
 Location: POST /post_message_to_chat.php
@@ -83,6 +83,59 @@ for (var i = 1; i > 0; i++) {
   xhr.send(form);
 }
 </pre>
+==Getting Messages==
+Messages are stored in two files: data/messages/ROOMNAME/config.json (the topic text), and data/messages/ROOMNAME/msg.json (the messages).
+
+The ROOMNAME is the room name, but with string replacements defined [[Function: cleanFilename()|here]].
+==Getting User Data==
+Send a GET to api/users/index.php?name=USERNAME HERE, where USERNAME HERE is the username you want to get data from.
+
+Sample code:
+<pre>var xhr = new XMLHttpRequest();
+xhr.onreadystatechange = function() {
+	if (xhr.status == 200 && xhr.readyState == 4) {
+		console.log(xhr.responseText);
+	}
+}
+xhr.open('GET', '/api/users/index.php?name=admin');
+xhr.send();</pre>
+Sample output:
+<pre>{
+    "status": true,
+    "message": "User found! See details.",
+    "name": "admin",
+    "details": {
+        "text": "",
+        "github": "weeklyd3",
+        "site": "https:\/\/example.com"
+    },
+    "banned": {
+        "status": false
+    }
+}</pre>
+Output explanation:
+*status: If the request completed successfully.
+*message: Human-readable message.
+*name: User name.
+*details: User details:
+**text: About me contents
+**github: GitHub username
+**site: Personal site URL
+*banned: If user is banned
+**status: The boolean value. If true, then the user is banned. Otherwise, the user is not banned.
+
+Example: Getting personal site
+<pre>var xhr = new XMLHttpRequest();
+xhr.onreadystatechange = function() {
+	if (xhr.status == 200 && xhr.readyState == 4) {
+		response = JSON.parse(xhr.responseText);
+	}
+}
+xhr.open('GET', '/api/users/index.php?name=admin');
+xhr.send();
+console.log("Personal site:")
+console.log(response.details.site);</pre>
+Output: a URL.
 ==Parsing Markdown==
 Take your pick at the POST form data!
 <pre>
