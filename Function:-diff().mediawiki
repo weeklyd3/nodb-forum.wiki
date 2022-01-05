@@ -1,4 +1,4 @@
-Defined in libraries/diff.php
+Defined in libraries/diff.php. Include that file to use this function.
 
  diff(string $old, string $new): null
 
