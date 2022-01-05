@@ -147,3 +147,4 @@ POST form data:
 </pre>
 It will return the parsed Markdown (using [https://github.com/erusev/parsedown Parsedown]), without any DOCTYPE's or anything else.
 ==Have fun!==
+Just make sure you don't overload the server or get into huge trouble.
