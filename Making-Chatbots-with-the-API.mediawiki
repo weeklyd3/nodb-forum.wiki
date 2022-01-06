@@ -1,5 +1,5 @@
 ==Before we go any further==
-If you are too abusive on your target, you might get banned by the admins. You have the potential to harm the site more than a spammer posting psam manually. Test on a [[Installing|sample installation]] first!
+If you are too abusive on your target, you might get banned by the admins. You have the potential to harm the site more than a spammer posting spam manually. Test on a [[Installing|sample installation]] first!
 ==Sending messages==
 You should send this request:
 <pre>
