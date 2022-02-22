@@ -5,11 +5,13 @@ __NOTOC__
 just kidding, no ads allowed.
 
 ----
-Something missing? '''''[https://github.com/weeklyd3/nodb-forum/wiki/_new Add a page]'''''
+Something missing? '''''[[_new|Add a page]]'''''
 ----
 '''For Administrators''': [[PHP Trial Web Server]] | [[Installing]] | [[Upgrading]] | [[Plugins]] | [[Removing Abusive Users]] | [[User Bans]]
 ----
-==For Software Developers==
+'''For application developers:''' ''[[Making Chatbots with the API|Bot docs]]''
+----
+==Function List==
 ===Filesystem functions===
 *[[Function: cleanFilename|cleanFilename]]
 *[[Function: logmsg|logmsg]]
@@ -24,5 +26,3 @@ Something missing? '''''[https://github.com/weeklyd3/nodb-forum/wiki/_new Add a 
 *[[Function: friendlyDate|friendlyDate]]
 ===Misc. functions===
 *[[Function: donothing|donothing]] 
-
-'''For application developers:''' ''[[Making Chatbots with the API|Bot docs]]''
