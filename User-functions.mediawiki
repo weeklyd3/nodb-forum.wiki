@@ -1,0 +1,6 @@
+The following functions are related to users:
+
+*[[Function: blockCheck|blockCheck]]
+*[[Function: verifyAdmin|verifyAdmin]]
+*[[Function: getname|getname]]
+*[[Function: blockCheck|blockCheck]]
