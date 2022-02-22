@@ -7,4 +7,4 @@ Something missing? '''''[https://github.com/weeklyd3/nodb-forum/wiki/_new Add a 
 ----
 '''For Administrators''': [[PHP Trial Web Server]] | [[Installing]] | [[Upgrading]] | [[Plugins]] | [[Removing Abusive Users]] | [[User Bans]]
 ----
-'''For developers''': ''Functions'': [[Function: cleanFilename()|cleanFilename]] | [[Function: custom_substr_count()|custom_substr_count]] | [[Function: diff()|diff]] | [[Function: friendlyDate()|friendlyDate]] | [[Function: getname()|getname]] | [[Function: verifyAdmin()|verifyAdmin]] | [[Function: blockCheck()|blockCheck]] | ''[[Making Chatbots with the API|Bot docs]]''
+'''For developers''': ''Functions'': [[Function: cleanFilename|cleanFilename]] | [[Function: custom_substr_count|custom_substr_count]] | [[Function: diff|diff]] | [[Function: friendlyDate|friendlyDate]] | [[Function: getname|getname]] | [[Function: verifyAdmin|verifyAdmin]] | [[Function: blockCheck|blockCheck]] | [[Function: donothing|donothing]] | [[Function: logmsg|logmsg]] | ''[[Making Chatbots with the API|Bot docs]]''
