@@ -1,0 +1,3 @@
+The following filesystem functions are documented:
+*[[Function: cleanFilename|cleanFilename]]
+*[[Function: logmsg|logmsg]]
