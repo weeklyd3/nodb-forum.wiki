@@ -1,0 +1,14 @@
+ logmsg(string $subject, string $details, ?string $user)
+
+Logs the message and returns <code>null</code>.
+
+The log is viewable at <code>/logs.php</code>.
+
+The <code>subject</code> field currently has the following values:
+*users
+*error
+*ban
+*setting
+*Topic created
+
+''More as they are used...''
