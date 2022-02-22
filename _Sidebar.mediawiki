@@ -11,18 +11,7 @@ Something missing? '''''[[_new|Add a page]]'''''
 ----
 '''For application developers:''' ''[[Making Chatbots with the API|Bot docs]]''
 ----
-==Function List==
-===Filesystem functions===
-*[[Function: cleanFilename|cleanFilename]]
-*[[Function: logmsg|logmsg]]
-===User functions===
-*[[Function: blockCheck|blockCheck]]
-*[[Function: verifyAdmin|verifyAdmin]]
-*[[Function: getname|getname]]
-*[[Function: blockCheck|blockCheck]]
-===String/display functions===
-*[[Function: custom_substr_count|custom_substr_count]]
-*[[Function: diff|diff]] 
-*[[Function: friendlyDate|friendlyDate]]
-===Misc. functions===
-*[[Function: donothing|donothing]] 
+==Function list==
+*[[Filesystem functions]]
+*[[User functions]]
+*[[String/display functions]]
