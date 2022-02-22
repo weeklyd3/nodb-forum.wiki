@@ -1,3 +1,5 @@
 The following filesystem functions are documented:
+*[[Function: copyDir|copyDir]]
+*[[Function: restore|restore]]
 *[[Function: cleanFilename|cleanFilename]]
 *[[Function: logmsg|logmsg]]
