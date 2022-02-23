@@ -1,0 +1,4 @@
+ deletionReasons(): null
+
+Lists deletion reasons:
+ <option value="other - Another reason, rationale is in details field.">Another reason, rationale is in details field. (other)</option><option value="requested - Author requested deletion in good faith.">Author requested deletion in good faith. (requested)</option><option value="gibberish - Patent nonsense or test topic">Patent nonsense or test topic (gibberish)</option><option value="spam - Exists to promote something, and does not disclose affiliation.">Exists to promote something, and does not disclose affiliation. (spam)</option><option value="offensive - Offensive content">Offensive content (offensive)</option><option value="copyright - Copyright violation/issue">Copyright violation/issue (copyright)</option>
