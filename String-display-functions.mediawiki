@@ -4,3 +4,4 @@ The following functions manipulate strings or create displayable strings:
 *[[Function: diff|diff]] 
 *[[Function: friendlyDate|friendlyDate]]
 *[[Function: donothing|donothing]]
+*[[Function: deletionReasons|deletionReasons]]
