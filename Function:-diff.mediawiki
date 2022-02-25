@@ -1,6 +1,6 @@
 Defined in libraries/diff.php. Include that file to use this function.
 
- diff(string $old, string $new): null
+ diff(string $old, string $new, string $oldcaption = "Old revision", string $newcaption = "New revision"): null
 
 Constructs a diff of the two strings.
 
@@ -10,25 +10,26 @@ Sample input:
 
  diff("This is an unchanged line\nThis is a changed line", "This is an unchanged line\nChanged!\nAdded line");
 
-Sample output:
+Sample output (I know, it's messy but it works):
 <pre>
-	<table class="table">
-		<tr><th>Original</th><th>Comment</th><th>New</th></tr>
-				<tr>
-				 <td style="white-space:break-spaces;"><del>This is an unchanged line</del></td>
-				 <td class="diff-comment">kept -></td>
-				 <td style="white-space:break-spaces;"><ins>This is an unchanged line</ins></td>
-			 </tr>		<tr>
-				 <td class="delete-string" style="white-space:break-spaces;"><del>This is a changed line</del></td>
-				 <td class="diff-comment">kept -></td>
-				 <td style="white-space:break-spaces;"  class="add-string"><ins>Changed!</ins></td>
-			 </tr>		<tr>
-				 <td class="delete-string" style="white-space:break-spaces;"><del></del></td>
-				 <td class="diff-comment">added -></td>
-				 <td style="white-space:break-spaces;"  class="add-string"><ins>Added line</ins></td>
-			 </tr>	</table>
+<table class="fixed-layout table exempt-from-format" style="width: 100%;">
+		<tbody><tr>
+		<th style="width: 50%;">Old revision</th>
+		<th style="width: 50%;">New revision</th>
+		</tr>
+		<tr>
+					<td colspan="2">
+						(1 identical row(s) skipped)
+					</td>
+				</tr><tr><td><span style="background-color: red; color: white;">T</span>h<span style="background-color: red; color: white;">i</span><span style="background-color: red; color: white;">s</span><span style="background-color: red; color: white;"> </span><span style="background-color: red; color: white;">i</span><span style="background-color: red; color: white;">s</span><span style="background-color: red; color: white;"> </span><span style="background-color: red; color: white;">a</span><span style="background-color: red; color: white;"> </span><span style="background-color: red; color: white;">c</span><span style="background-color: red; color: white;">h</span><span style="background-color: red; color: white;">a</span><span style="background-color: red; color: white;">n</span><span style="background-color: red; color: white;">g</span><span style="background-color: red; color: white;">e</span><span style="background-color: red; color: white;">d</span><span style="background-color: red; color: white;"> </span><span style="background-color: red; color: white;">l</span><span style="background-color: red; color: white;">i</span><span style="background-color: red; color: white;">n</span><span style="background-color: red; color: white;">e</span></td><td><span style="background-color: lime; color: black;">C</span>h<span style="background-color: lime; color: black;">a</span><span style="background-color: lime; color: black;">n</span><span style="background-color: lime; color: black;">g</span><span style="background-color: lime; color: black;">e</span><span style="background-color: lime; color: black;">d</span><span style="background-color: lime; color: black;">!</span></td></tr><tr><td><i>(empty)</i><span style="background-color: red; color: white;"></span></td><td><span style="background-color: lime; color: black;">A</span><span style="background-color: lime; color: black;">d</span><span style="background-color: lime; color: black;">d</span><span style="background-color: lime; color: black;">e</span><span style="background-color: lime; color: black;">d</span><span style="background-color: lime; color: black;"> </span><span style="background-color: lime; color: black;">l</span><span style="background-color: lime; color: black;">i</span><span style="background-color: lime; color: black;">n</span><span style="background-color: lime; color: black;">e</span></td></tr>	</tbody></table>
 </pre>
 
 Screenshot of output:<br />
-<img src="https://user-images.githubusercontent.com/79176077/148154018-f132e393-3754-444d-a073-67b9a3381f93.png" />
+<img src="https://user-images.githubusercontent.com/79176077/155643551-c03101d2-db66-408c-ba8e-ba2c365375b8.png" />
 
+It is also possible to specify custom headers:
+<pre>
+ diff("This is an unchanged line\nThis is a changed line", "This is an unchanged line\nChanged!\nAdded line", "Sample custom header", "Inserted text (custom header)");
+</pre>
+gives you
+<img src="https://user-images.githubusercontent.com/79176077/155643687-050450aa-0725-4825-b9b6-53007ea8e576.png" />
