@@ -1,0 +1,1 @@
+Perhaps you were looking for [this page](https://github.com/weeklyd3/nodb-forum/wiki/_new)?
