@@ -1,10 +1,15 @@
 You may install additional plugins to improve software functionality. 
+
+'''''WARNING: Not all plugins are reviewed. They could compromise accounts and perform actions on users' behalf without their consent. We cannot guarantee every plugin's safety.'''''
+
+Feel free to add new plugins to the list below.
 == Available Plugins ==
 *<a href="https://github.com/weeklyd3/nodb-forum-tos-edit">TOS Editor</a>
 *<a href="https://github.com/weeklyd3/nodb-forum-ban-appeal">Ban Appeal</a>
 == Installation ==
 You can find the download links above.
 *Press Download Code, or a different download method if the repo says so.
+*Remove the branch name.
 *Upload the folder inside to the extensions/ directory.
 *The tree now looks like this:
 <!-- I'm sorry, I drew this by hand. -->
