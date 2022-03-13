@@ -21,3 +21,23 @@ nodb-forum
 ...
 </pre>
 *Save the files. The plugins should work in the software.
+== Making New Plugins ==
+It is preferred to make the folder of a plugin look like this:
+<pre>
+your-plugin-folder
+ |
+ +---config.json
+ |
+ +---config.php
+</pre>
+
+(If there are no configuration options, you can ignore config.php.)
+
+<code>config.json</code> should contain something like this:
+<pre>
+{
+  "name":"YOUR NAME HERE",
+  "description":"DESCRIPTION HERE",
+}
+</pre>
+It is recommended to save configuration options here.
