@@ -3,3 +3,4 @@ The following filesystem functions are documented:
 *[[Function: restore|restore]]
 *[[Function: cleanFilename|cleanFilename]]
 *[[Function: logmsg|logmsg]]
+*[[Function: getDirSize|getDirSize]]
