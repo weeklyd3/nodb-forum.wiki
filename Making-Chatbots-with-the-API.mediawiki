@@ -86,7 +86,7 @@ for (var i = 1; i > 0; i++) {
 ==Getting Messages==
 Messages are stored in two files: data/messages/ROOMNAME/config.json (the topic text), and data/messages/ROOMNAME/msg.json (the messages).
 
-The ROOMNAME is the room name, but with string replacements defined [[Function: cleanFilename()|here]].
+The ROOMNAME is the room name, but with string replacements defined [[Function: cleanFilename|here]].
 ==Getting User Data==
 Send a GET to api/users/index.php?name=USERNAME HERE, where USERNAME HERE is the username you want to get data from.
 
