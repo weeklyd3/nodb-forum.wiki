@@ -4,8 +4,9 @@ You may install additional plugins to improve software functionality.
 
 Feel free to add new plugins to the list below.
 == Available Plugins ==
-*<a href="https://github.com/weeklyd3/nodb-forum-tos-edit">TOS Editor</a>
-*<a href="https://github.com/weeklyd3/nodb-forum-ban-appeal">Ban Appeal</a>
+To request that we add a plugin, please add it directly or open an issue.
+
+(The list has moved [[Plugin list|here]])
 == Installation ==
 You can find the download links above.
 *Press Download Code, or a different download method if the repo says so.
