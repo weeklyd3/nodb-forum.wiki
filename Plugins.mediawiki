@@ -21,11 +21,14 @@ nodb-forum
  |       +---nodb-forum-tos-edit
  |                  |
  |                  +---index.php
+ |                  |
+ |                  +---config.json
  |
  +---public
 ...
 </pre>
 *Save the files. The plugins should work in the software.
+*Go to version.php to make sure the plugin was installed.
 == Making New Plugins ==
 It is preferred to make the folder of a plugin look like this:
 <pre>
