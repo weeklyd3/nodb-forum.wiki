@@ -43,7 +43,8 @@ your-plugin-folder
 {
   "name":"YOUR NAME HERE",
   "description":"DESCRIPTION HERE",
-  "url:"URL HERE"
+  "url:"URL HERE",
+  "version":"VERSION HERE"
 }
 </pre>
 It is recommended to save configuration options here.
